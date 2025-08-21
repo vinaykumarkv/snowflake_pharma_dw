@@ -1,0 +1,5 @@
+drug_id,drug_name,therapeutic_class,manufacturer
+1,Atorvastatin,Cardiovascular,Pfizer
+2,Metformin,Diabetes,Novartis
+3,Amoxicillin,Antibiotic,GSK
+4,Omeprazole,Gastrointestinal,AstraZeneca

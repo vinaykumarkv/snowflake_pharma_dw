@@ -1,0 +1,4 @@
+pharmacy_id,pharmacy_name,region,type
+201,HealthPlus,North,Retail
+202,CareMeds,West,Hospital
+203,PharmaOne,East,Retail

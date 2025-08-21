@@ -1,0 +1,4 @@
+prescription_id,patient_id,doctor_id,drug_id,pharmacy_id,date_id,quantity,sales_amount
+5001,1001,101,2,201,20250101,30,120.00
+5002,1002,102,1,202,20250102,60,300.00
+5003,1003,103,3,203,20250103,10,50.00

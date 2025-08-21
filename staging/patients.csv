@@ -1,0 +1,4 @@
+patient_id,age_group,gender,condition
+1001,30-39,M,Diabetes
+1002,40-49,F,Hypertension
+1003,20-29,F,Infection
